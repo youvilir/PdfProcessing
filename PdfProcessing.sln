@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7E36C0DB-D862-406C-A58F-DB8A51885A96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfProcessing.Contracts", "src\PdfProcessing.Contracts\PdfProcessing.Contracts.csproj", "{2BC4B7C7-B66B-44FA-90AA-BB761E76B97D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfProcessing.ApiGateway", "src\PdfProcessing.ApiGateway\PdfProcessing.ApiGateway.csproj", "{72DD06CC-1030-464D-A8CF-F99D77D6D9EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfProcessing.BackgroundWorker", "src\PdfProcessing.BackgroundWorker\PdfProcessing.BackgroundWorker.csproj", "{1A402E94-2E8E-4F03-8849-8B5697512216}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfProcessing.Domain", "src\PdfProcessing.Domain\PdfProcessing.Domain.csproj", "{BA84C12E-77F7-4870-A6A5-65D7063A9A45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfProcessing.Application", "src\PdfProcessing.Application\PdfProcessing.Application.csproj", "{3AF46CDA-0972-47C7-9141-B6D6F98EF0F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PdfProcessing.Infrastructure", "src\PdfProcessing.Infrastructure\PdfProcessing.Infrastructure.csproj", "{213CCA72-03F6-4D74-A768-31A09D71B6D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BC4B7C7-B66B-44FA-90AA-BB761E76B97D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BC4B7C7-B66B-44FA-90AA-BB761E76B97D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BC4B7C7-B66B-44FA-90AA-BB761E76B97D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BC4B7C7-B66B-44FA-90AA-BB761E76B97D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72DD06CC-1030-464D-A8CF-F99D77D6D9EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72DD06CC-1030-464D-A8CF-F99D77D6D9EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72DD06CC-1030-464D-A8CF-F99D77D6D9EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72DD06CC-1030-464D-A8CF-F99D77D6D9EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A402E94-2E8E-4F03-8849-8B5697512216}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A402E94-2E8E-4F03-8849-8B5697512216}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A402E94-2E8E-4F03-8849-8B5697512216}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A402E94-2E8E-4F03-8849-8B5697512216}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA84C12E-77F7-4870-A6A5-65D7063A9A45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA84C12E-77F7-4870-A6A5-65D7063A9A45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA84C12E-77F7-4870-A6A5-65D7063A9A45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA84C12E-77F7-4870-A6A5-65D7063A9A45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AF46CDA-0972-47C7-9141-B6D6F98EF0F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AF46CDA-0972-47C7-9141-B6D6F98EF0F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AF46CDA-0972-47C7-9141-B6D6F98EF0F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AF46CDA-0972-47C7-9141-B6D6F98EF0F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{213CCA72-03F6-4D74-A768-31A09D71B6D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{213CCA72-03F6-4D74-A768-31A09D71B6D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{213CCA72-03F6-4D74-A768-31A09D71B6D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{213CCA72-03F6-4D74-A768-31A09D71B6D7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2BC4B7C7-B66B-44FA-90AA-BB761E76B97D} = {7E36C0DB-D862-406C-A58F-DB8A51885A96}
+		{72DD06CC-1030-464D-A8CF-F99D77D6D9EA} = {7E36C0DB-D862-406C-A58F-DB8A51885A96}
+		{1A402E94-2E8E-4F03-8849-8B5697512216} = {7E36C0DB-D862-406C-A58F-DB8A51885A96}
+		{BA84C12E-77F7-4870-A6A5-65D7063A9A45} = {7E36C0DB-D862-406C-A58F-DB8A51885A96}
+		{3AF46CDA-0972-47C7-9141-B6D6F98EF0F7} = {7E36C0DB-D862-406C-A58F-DB8A51885A96}
+		{213CCA72-03F6-4D74-A768-31A09D71B6D7} = {7E36C0DB-D862-406C-A58F-DB8A51885A96}
+	EndGlobalSection
+EndGlobal
